@@ -10,14 +10,12 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 728,
-    "timeDay": 435,
-    "timeWeek": 497,
-    "timeMonth": 508,
+    "time": 729,
+    "timeDay": 878,
+    "timeWeek": 532,
+    "timeMonth": 518,
     "timeYear": 706,
-    "dailyMinutesDown": {
-      "2025-12-21": 30
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Jhferry",
@@ -31,12 +29,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 984,
-    "timeDay": 736,
-    "timeWeek": 948,
-    "timeMonth": 970,
+    "timeDay": 755,
+    "timeWeek": 913,
+    "timeMonth": 955,
     "timeYear": 959,
     "dailyMinutesDown": {
-      "2025-12-21": 29,
       "2026-01-02": 27
     }
   },
@@ -51,13 +48,12 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.64%",
-    "time": 927,
-    "timeDay": 1288,
-    "timeWeek": 1953,
-    "timeMonth": 1253,
-    "timeYear": 907,
+    "time": 928,
+    "timeDay": 1377,
+    "timeWeek": 1883,
+    "timeMonth": 1244,
+    "timeYear": 909,
     "dailyMinutesDown": {
-      "2025-12-21": 29,
       "2026-08-01": 218,
       "2026-10-16": 301,
       "2026-10-15": 1369
@@ -75,12 +71,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 576,
-    "timeDay": 383,
-    "timeWeek": 458,
+    "timeDay": 548,
+    "timeWeek": 455,
     "timeMonth": 483,
     "timeYear": 548,
     "dailyMinutesDown": {
-      "2025-12-21": 28,
       "2026-08-01": 153
     }
   }
